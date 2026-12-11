@@ -9,6 +9,7 @@ claude/            Claude Code 스킬 (~/.claude/skills/ 에 연결)
   review-loop/     PR 전에 돌리는 다중 에이전트 검수 루프
   ui-review/       실제 브라우저에서 사용자처럼 조작하며 여러 데이터·화면 조건으로 UI를 검수
   mvp-ui-design/   디자인 시스템이 없는 MVP 단계에서 UX 이론과 국내 앱 패턴을 근거로 초기 UI를 잡음
+  api-spec-first/  새 API를 코드보다 먼저 흐름·비즈니스 룰·API 명세·DB 설계로 정리하고 승인받은 뒤 구현
 install.sh         claude/ 의 스킬을 ~/.claude/skills/ 에 심볼릭 링크로 연결
 ```
 
